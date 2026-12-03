@@ -1,8 +1,8 @@
 {
-  "solved": 277,
+  "solved": 278,
   "total": 4129,
   "levels": {
-    "Easy": { "n": 200, "of": 978 },
+    "Easy": { "n": 201, "of": 978 },
     "Medium": { "n": 69, "of": 2155 },
     "Hard": { "n": 8, "of": 996 }
   }
