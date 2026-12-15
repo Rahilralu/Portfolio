@@ -1,9 +1,9 @@
 {
   "solved": 278,
-  "total": 4142,
+  "total": 4143,
   "levels": {
     "Easy": { "n": 201, "of": 980 },
     "Medium": { "n": 69, "of": 2162 },
-    "Hard": { "n": 8, "of": 1000 }
+    "Hard": { "n": 8, "of": 1001 }
   }
 }
